@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "TicketSync",
+  "version": "1.0.0",
+  "description": "Uma extensão simples para Google Chrome e Microsoft Edge",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "logo.ico"
+  },
+  "icons": {
+    "16": "logo.ico",
+    "32": "logo.ico",
+    "48": "logo.ico",
+    "128": "logo.ico"
+  },
+  "permissions": ["storage", "activeTab"]
+}

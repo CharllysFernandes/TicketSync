@@ -1,0 +1,72 @@
+/* Customizações adicionais para a extensão */
+body {
+    width: 400px;
+    min-height: 500px;
+    margin: 0;
+    padding: 0;
+}
+
+.section {
+    padding: 1rem 1rem;
+}
+
+.logo-image {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.toggle-icon {
+    transition: opacity 0.3s ease;
+    user-select: none;
+}
+
+.toggle-icon:hover {
+    opacity: 0.7;
+}
+
+/* URLs dinâmicas */
+.url-field {
+    margin-bottom: 0.75rem;
+}
+
+.url-field [data-remove-url] {
+    transition: all 0.3s ease;
+}
+
+.url-field [data-remove-url]:hover {
+    transform: scale(1.1);
+}
+
+/* Status personalizado */
+#status {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+#status.is-success {
+    background-color: #48c78e;
+    color: white;
+}
+
+#status.is-danger {
+    background-color: #f14668;
+    color: white;
+}
+
+#status:empty {
+    display: none;
+}
+
+/* Ajustes para botões */
+.buttons {
+    margin-top: 1rem;
+}
+
+.buttons .button {
+    margin-bottom: 0.5rem;
+}

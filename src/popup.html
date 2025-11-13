@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TicketSync</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <section class="section py-4 px-4">
+        <div class="container">
+            <!-- Header com Logo -->
+            <div class="has-text-centered mb-4">
+                <figure class="image is-64x64 is-inline-block mb-2">
+                    <img src="logo.ico" alt="TicketSync Logo" class="logo-image">
+                </figure>
+                <h1 class="title is-4 mb-1" id="appName">TicketSync</h1>
+                <p class="subtitle is-7 has-text-grey-light" id="appVersion">v1.0.0</p>
+            </div>
+
+            <h2 class="subtitle is-6 has-text-centered mb-4">Bem-vindo!</h2>
+
+            <!-- Card de Status -->
+            <div class="box has-text-centered">
+                <p class="mb-3">
+                    <span class="icon is-large has-text-success">
+                        <i class='bx bx-check-circle bx-lg'></i>
+                    </span>
+                </p>
+                <p class="subtitle is-6 mb-2">Extensão Ativa</p>
+                <p class="is-size-7 has-text-grey">
+                    Configure suas credenciais do Supabase para começar.
+                </p>
+            </div>
+
+            <!-- Informações de Conexão -->
+            <article class="message is-info is-small mb-4">
+                <div class="message-body py-2 px-3">
+                    <p class="is-size-7" id="connectionStatus">
+                        <i class='bx bx-info-circle'></i> Acesse as configurações para conectar ao Supabase.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Botões de Ação -->
+            <div class="buttons">
+                <button id="settingsBtn" class="button is-primary is-small is-fullwidth">
+                    <span class="icon is-small">
+                        <i class='bx bx-cog'></i>
+                    </span>
+                    <span>Configurações</span>
+                </button>
+                <button id="refreshBtn" class="button is-light is-small is-fullwidth">
+                    <span class="icon is-small">
+                        <i class='bx bx-refresh'></i>
+                    </span>
+                    <span>Atualizar Status</span>
+                </button>
+            </div>
+
+            <!-- Status -->
+            <div id="status"></div>
+        </div>
+    </section>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>

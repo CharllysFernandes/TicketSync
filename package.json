@@ -1,0 +1,24 @@
+{
+  "name": "ticketsync",
+  "version": "1.0.0",
+  "description": "Uma extensão simples para Google Chrome e Microsoft Edge",
+  "scripts": {
+    "build": "npm run build:popup && npm run build:settings && npm run copy-files",
+    "build:popup": "tsc src/popup.ts --outDir dist --target ES2020 --lib ES2020,DOM --types chrome --skipLibCheck",
+    "build:settings": "tsc src/settings.ts --outDir dist --target ES2020 --lib ES2020,DOM --types chrome --skipLibCheck",
+    "copy-files": "cp src/popup.html dist/ && cp src/settings.html dist/ && cp src/popup.css dist/ && cp src/logo.ico dist/ && cp manifest.json dist/",
+    "watch": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.268",
+    "typescript": "^5.3.3"
+  },
+  "keywords": [
+    "chrome-extension",
+    "edge-extension",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configurações - TicketSync</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <section class="section py-4 px-4">
+        <div class="container">
+            <!-- Header com Logo -->
+            <div class="has-text-centered mb-4">
+                <figure class="image is-64x64 is-inline-block mb-2">
+                    <img src="logo.ico" alt="TicketSync Logo" class="logo-image">
+                </figure>
+                <h1 class="title is-4 mb-1" id="appName">TicketSync</h1>
+                <p class="subtitle is-7 has-text-grey-light" id="appVersion">v1.0.0</p>
+            </div>
+
+            <!-- Botão Voltar -->
+            <button id="backBtn" class="button is-text is-small mb-3">
+                <span class="icon is-small">
+                    <i class='bx bx-arrow-back'></i>
+                </span>
+                <span>Voltar</span>
+            </button>
+
+            <h2 class="subtitle is-6 has-text-centered mb-4">Configuração do Supabase</h2>
+
+            <!-- Formulário -->
+            <form id="supabaseForm">
+                <!-- URL do Supabase -->
+                <div class="field">
+                    <label class="label is-small">URL do Supabase</label>
+                    <div class="control">
+                        <input class="input is-small" type="url" id="supabaseUrl"
+                            placeholder="https://seu-projeto.supabase.co" required>
+                    </div>
+                </div>
+
+                <!-- Anon Key -->
+                <div class="field">
+                    <label class="label is-small">Anon Key</label>
+                    <div class="control has-icons-right">
+                        <input class="input is-small" type="password" id="supabaseKey"
+                            placeholder="Sua chave pública (anon key)" required>
+                        <span class="icon is-small is-right toggle-icon" id="toggleKey"
+                            style="pointer-events: all; cursor: pointer;">
+                            <i class='bx bx-show'></i>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Service Role Key -->
+                <div class="field">
+                    <label class="label is-small">Service Role Key (Opcional)</label>
+                    <div class="control has-icons-right">
+                        <input class="input is-small" type="password" id="supabaseServiceKey"
+                            placeholder="Chave de serviço (opcional)">
+                        <span class="icon is-small is-right toggle-icon" id="toggleServiceKey"
+                            style="pointer-events: all; cursor: pointer;">
+                            <i class='bx bx-show'></i>
+                        </span>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Botão Salvar Credenciais -->
+            <button id="saveCredentialsBtn" class="button is-primary is-small is-fullwidth mb-4">
+                <span class="icon is-small">
+                    <i class='bx bx-save'></i>
+                </span>
+                <span>Salvar Credenciais do Supabase</span>
+            </button>
+
+            <hr class="my-4">
+
+            <h2 class="subtitle is-6 has-text-centered mb-4">URLs do Sistema de Tickets</h2>
+
+            <!-- Container de URLs -->
+            <div id="urlsContainer">
+                <div class="field has-addons url-field" data-url-index="0">
+                    <div class="control is-expanded">
+                        <input class="input is-small" type="url"
+                            placeholder="https://seu-znuny.com ou https://seu-invgate.com" data-url-input>
+                    </div>
+                    <div class="control">
+                        <button type="button" class="button is-danger is-small" data-remove-url style="display: none;">
+                            <span class="icon is-small">
+                                <i class='bx bx-x'></i>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Botão Adicionar URL -->
+            <button id="addUrlBtn" class="button is-link is-small is-light mb-3">
+                <span class="icon is-small">
+                    <i class='bx bx-plus'></i>
+                </span>
+                <span>Adicionar URL</span>
+            </button>
+
+            <!-- Botão Salvar URLs -->
+            <button id="saveUrlsBtn" class="button is-success is-small is-fullwidth mb-4">
+                <span class="icon is-small">
+                    <i class='bx bx-check'></i>
+                </span>
+                <span>Salvar URLs do Sistema</span>
+            </button>
+
+            <!-- Info Box -->
+            <article class="message is-info is-small mb-4 mt-4">
+                <div class="message-body py-2 px-3">
+                    <small><i class='bx bx-lock-alt'></i> Suas credenciais e URLs são armazenadas localmente de forma
+                        segura.</small>
+                </div>
+            </article>
+
+            <!-- Botões de Ação -->
+            <div class="buttons">
+                <button id="saveAllBtn" class="button is-info is-small is-fullwidth">
+                    <span class="icon is-small">
+                        <i class='bx bx-save'></i>
+                    </span>
+                    <span>Salvar Tudo</span>
+                </button>
+                <button id="clearBtn" class="button is-light is-small is-fullwidth">
+                    <span class="icon is-small">
+                        <i class='bx bx-trash'></i>
+                    </span>
+                    <span>Limpar Tudo</span>
+                </button>
+            </div>
+
+            <!-- Status -->
+            <div id="status"></div>
+        </div>
+    </section>
+
+    <script src="settings.js"></script>
+</body>
+
+</html>
